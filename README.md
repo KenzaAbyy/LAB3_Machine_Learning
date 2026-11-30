@@ -77,8 +77,7 @@ was detected between the three subsets.
 | Kaspersky | 1 | 44 | 2.41% |
 | Total | 35 | 1825 | 100% |
 
-The complete source manifest is available in
-[data/sources.csv](data/sources.csv).
+
 
 Wikipedia content is generally distributed under
 CC BY-SA licensing conditions.
@@ -202,9 +201,7 @@ To evaluate the classification models, I used:
 - Classification reports.
 - Confusion matrices.
 
-### Final Confusion Matrix
 
-![Final Confusion Matrix](results/preprocessing/final_confusion_matrix.png)
 
 ## 6. Part II — Transformer Text Generation
 
@@ -226,7 +223,6 @@ The overall training loss was 6.420712.
 Training completed in 105 optimization steps
 and approximately 131.80 seconds.
 
-![AraGPT2 Training Loss](results/figures/aragpt2_training_loss.png)
 
 ### Text Generation Evaluation
 
